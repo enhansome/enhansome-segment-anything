@@ -21,7 +21,7 @@
                 "open_issues": 274,
                 "owner": "openai",
                 "repo": "CLIP",
-                "stars": 34675,
+                "stars": 34676,
                 "topics": [
                   "deep-learning",
                   "machine-learning"
@@ -151,7 +151,7 @@
                 "open_issues": 599,
                 "owner": "facebookresearch",
                 "repo": "segment-anything",
-                "stars": 55189,
+                "stars": 55191,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:42:58.421Z"
@@ -219,10 +219,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-05-30T02:29:40Z",
-                "open_issues": 491,
+                "open_issues": 492,
                 "owner": "facebookresearch",
                 "repo": "sam2",
-                "stars": 20248,
+                "stars": 20252,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:42:58.421Z"
@@ -385,7 +385,7 @@
                     "open_issues": 111,
                     "owner": "SysCV",
                     "repo": "sam-hq",
-                    "stars": 4267,
+                    "stars": 4268,
                     "topics": [
                       "high-quality",
                       "sam",
@@ -434,7 +434,7 @@
                     "open_issues": 147,
                     "owner": "CASIA-LMC-Lab",
                     "repo": "FastSAM",
-                    "stars": 8450,
+                    "stars": 8449,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -455,7 +455,7 @@
                     "open_issues": 119,
                     "owner": "ChaoningZhang",
                     "repo": "MobileSAM",
-                    "stars": 5935,
+                    "stars": 5937,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -659,7 +659,7 @@
                     "open_issues": 20,
                     "owner": "bowang-lab",
                     "repo": "MedSAM",
-                    "stars": 4459,
+                    "stars": 4460,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -1350,7 +1350,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2025-12-13T11:02:33Z",
-                    "open_issues": 114,
+                    "open_issues": 116,
                     "owner": "gaomingqi",
                     "repo": "Track-Anything",
                     "stars": 7014,
@@ -1378,7 +1378,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2025-12-13T11:02:33Z",
-                    "open_issues": 114,
+                    "open_issues": 116,
                     "owner": "gaomingqi",
                     "repo": "Track-Anything",
                     "stars": 7014,
@@ -1499,7 +1499,7 @@
                     "open_issues": 114,
                     "owner": "JIA-Lab-research",
                     "repo": "LISA",
-                    "stars": 2696,
+                    "stars": 2695,
                     "topics": [
                       "large-language-model",
                       "llm",
@@ -1525,7 +1525,7 @@
                     "open_issues": 5,
                     "owner": "bytedance",
                     "repo": "Sa2VA",
-                    "stars": 1701,
+                    "stars": 1702,
                     "topics": [
                       "computer-vision",
                       "large-language-models",
@@ -1594,7 +1594,7 @@
                     "open_issues": 310,
                     "owner": "IDEA-Research",
                     "repo": "Grounded-Segment-Anything",
-                    "stars": 17798,
+                    "stars": 17800,
                     "topics": [
                       "3d-whole-body-pose-estimation",
                       "automatic-labeling-system",
@@ -2112,7 +2112,7 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-23T21:43:01Z",
-                    "open_issues": 15,
+                    "open_issues": 16,
                     "owner": "kadirnar",
                     "repo": "segment-anything-video",
                     "stars": 980,
@@ -2404,7 +2404,7 @@
                     "open_issues": 72,
                     "owner": "continue-revolution",
                     "repo": "sd-webui-segment-anything",
-                    "stars": 3491,
+                    "stars": 3489,
                     "topics": [
                       "segment-anything",
                       "stable-diffusion",
@@ -2555,7 +2555,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:14:47.149Z",
+    "last_updated": "2026-11-28T22:37:34.309Z",
     "original_repository_info": {
       "archived": false,
       "description": "Tracking and collecting papers/projects/others related to Segment Anything.",
