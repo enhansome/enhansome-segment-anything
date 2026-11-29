@@ -21,7 +21,7 @@
                 "open_issues": 274,
                 "owner": "openai",
                 "repo": "CLIP",
-                "stars": 34676,
+                "stars": 34677,
                 "topics": [
                   "deep-learning",
                   "machine-learning"
@@ -45,7 +45,7 @@
                 "open_issues": 314,
                 "owner": "google-research",
                 "repo": "scenic",
-                "stars": 3849,
+                "stars": 3848,
                 "topics": [
                   "attention",
                   "computer-vision",
@@ -151,7 +151,7 @@
                 "open_issues": 599,
                 "owner": "facebookresearch",
                 "repo": "segment-anything",
-                "stars": 55191,
+                "stars": 55203,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:42:58.421Z"
@@ -222,7 +222,7 @@
                 "open_issues": 492,
                 "owner": "facebookresearch",
                 "repo": "sam2",
-                "stars": 20252,
+                "stars": 20258,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:42:58.421Z"
@@ -434,7 +434,7 @@
                     "open_issues": 147,
                     "owner": "CASIA-LMC-Lab",
                     "repo": "FastSAM",
-                    "stars": 8449,
+                    "stars": 8450,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -455,7 +455,7 @@
                     "open_issues": 119,
                     "owner": "ChaoningZhang",
                     "repo": "MobileSAM",
-                    "stars": 5937,
+                    "stars": 5938,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -565,7 +565,7 @@
                     "open_issues": 29,
                     "owner": "chongzhou96",
                     "repo": "EdgeSAM",
-                    "stars": 1182,
+                    "stars": 1183,
                     "topics": [
                       "coreml",
                       "on-device-ai",
@@ -590,7 +590,7 @@
                     "open_issues": 80,
                     "owner": "UX-Decoder",
                     "repo": "Semantic-SAM",
-                    "stars": 2849,
+                    "stars": 2850,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -659,7 +659,7 @@
                     "open_issues": 20,
                     "owner": "bowang-lab",
                     "repo": "MedSAM",
-                    "stars": 4460,
+                    "stars": 4461,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -1499,7 +1499,7 @@
                     "open_issues": 114,
                     "owner": "JIA-Lab-research",
                     "repo": "LISA",
-                    "stars": 2695,
+                    "stars": 2697,
                     "topics": [
                       "large-language-model",
                       "llm",
@@ -1594,7 +1594,7 @@
                     "open_issues": 310,
                     "owner": "IDEA-Research",
                     "repo": "Grounded-Segment-Anything",
-                    "stars": 17800,
+                    "stars": 17801,
                     "topics": [
                       "3d-whole-body-pose-estimation",
                       "automatic-labeling-system",
@@ -2404,7 +2404,7 @@
                     "open_issues": 72,
                     "owner": "continue-revolution",
                     "repo": "sd-webui-segment-anything",
-                    "stars": 3489,
+                    "stars": 3490,
                     "topics": [
                       "segment-anything",
                       "stable-diffusion",
@@ -2555,7 +2555,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:37:34.309Z",
+    "last_updated": "2026-11-29T22:54:28.549Z",
     "original_repository_info": {
       "archived": false,
       "description": "Tracking and collecting papers/projects/others related to Segment Anything.",
@@ -2564,7 +2564,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-04-26T03:57:08Z",
-      "open_issues": 1,
+      "open_issues": 2,
       "owner": "Hedlen",
       "repo": "awesome-segment-anything",
       "stars": 1696,
