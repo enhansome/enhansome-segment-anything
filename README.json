@@ -18,10 +18,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-03-25T18:46:40Z",
-                "open_issues": 274,
+                "open_issues": 273,
                 "owner": "openai",
                 "repo": "CLIP",
-                "stars": 34677,
+                "stars": 34684,
                 "topics": [
                   "deep-learning",
                   "machine-learning"
@@ -45,7 +45,7 @@
                 "open_issues": 314,
                 "owner": "google-research",
                 "repo": "scenic",
-                "stars": 3848,
+                "stars": 3850,
                 "topics": [
                   "attention",
                   "computer-vision",
@@ -124,7 +124,7 @@
                 "open_issues": 326,
                 "owner": "IDEA-Research",
                 "repo": "GroundingDINO",
-                "stars": 10778,
+                "stars": 10779,
                 "topics": [
                   "object-detection",
                   "open-world",
@@ -148,10 +148,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2024-09-18T17:46:55Z",
-                "open_issues": 599,
+                "open_issues": 600,
                 "owner": "facebookresearch",
                 "repo": "segment-anything",
-                "stars": 55203,
+                "stars": 55207,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:42:58.421Z"
@@ -222,7 +222,7 @@
                 "open_issues": 492,
                 "owner": "facebookresearch",
                 "repo": "sam2",
-                "stars": 20258,
+                "stars": 20262,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:42:58.421Z"
@@ -385,7 +385,7 @@
                     "open_issues": 111,
                     "owner": "SysCV",
                     "repo": "sam-hq",
-                    "stars": 4268,
+                    "stars": 4270,
                     "topics": [
                       "high-quality",
                       "sam",
@@ -431,10 +431,10 @@
                     "language": "Python",
                     "license": "AGPL-3.0",
                     "last_commit": "2024-07-30T13:35:06Z",
-                    "open_issues": 147,
+                    "open_issues": 145,
                     "owner": "CASIA-LMC-Lab",
                     "repo": "FastSAM",
-                    "stars": 8450,
+                    "stars": 8451,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -455,7 +455,7 @@
                     "open_issues": 119,
                     "owner": "ChaoningZhang",
                     "repo": "MobileSAM",
-                    "stars": 5938,
+                    "stars": 5941,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -659,7 +659,7 @@
                     "open_issues": 20,
                     "owner": "bowang-lab",
                     "repo": "MedSAM",
-                    "stars": 4461,
+                    "stars": 4463,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -713,7 +713,7 @@
                     "open_issues": 66,
                     "owner": "ImprintLab",
                     "repo": "Medical-SAM-Adapter",
-                    "stars": 1322,
+                    "stars": 1323,
                     "topics": [
                       "adapter",
                       "deep-learning",
@@ -761,7 +761,7 @@
                     "open_issues": 10,
                     "owner": "halleewong",
                     "repo": "ScribblePrompt",
-                    "stars": 222,
+                    "stars": 223,
                     "topics": [
                       "interactive-segmentation",
                       "medical-imaging",
@@ -832,11 +832,11 @@
                     "id": 635751761,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T20:53:33Z",
-                    "open_issues": 90,
+                    "last_commit": "2026-12-01T06:34:04Z",
+                    "open_issues": 95,
                     "owner": "computational-cell-analytics",
                     "repo": "micro-sam",
-                    "stars": 785,
+                    "stars": 786,
                     "topics": [
                       "annotation",
                       "automatic-segmentation",
@@ -885,7 +885,7 @@
                     "open_issues": 114,
                     "owner": "geekyutao",
                     "repo": "Inpaint-Anything",
-                    "stars": 7741,
+                    "stars": 7740,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -1030,7 +1030,7 @@
                     "open_issues": 10,
                     "owner": "SHI-Labs",
                     "repo": "Matting-Anything",
-                    "stars": 723,
+                    "stars": 722,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -1058,7 +1058,7 @@
                     "open_issues": 0,
                     "owner": "OpenGVLab",
                     "repo": "Instruct2Act",
-                    "stars": 377,
+                    "stars": 376,
                     "topics": [
                       "chatgpt",
                       "clip",
@@ -1353,7 +1353,7 @@
                     "open_issues": 116,
                     "owner": "gaomingqi",
                     "repo": "Track-Anything",
-                    "stars": 7014,
+                    "stars": 7013,
                     "topics": [
                       "inpaint-anything",
                       "interactive-tracking",
@@ -1381,7 +1381,7 @@
                     "open_issues": 116,
                     "owner": "gaomingqi",
                     "repo": "Track-Anything",
-                    "stars": 7014,
+                    "stars": 7013,
                     "topics": [
                       "inpaint-anything",
                       "interactive-tracking",
@@ -1409,7 +1409,7 @@
                     "open_issues": 41,
                     "owner": "z-x-yang",
                     "repo": "Segment-and-Track-Anything",
-                    "stars": 3147,
+                    "stars": 3148,
                     "topics": [
                       "interactive-segmentation",
                       "segment-anything",
@@ -1499,7 +1499,7 @@
                     "open_issues": 114,
                     "owner": "JIA-Lab-research",
                     "repo": "LISA",
-                    "stars": 2697,
+                    "stars": 2695,
                     "topics": [
                       "large-language-model",
                       "llm",
@@ -1522,7 +1522,7 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-10-30T06:00:24Z",
-                    "open_issues": 5,
+                    "open_issues": 4,
                     "owner": "bytedance",
                     "repo": "Sa2VA",
                     "stars": 1702,
@@ -1594,7 +1594,7 @@
                     "open_issues": 310,
                     "owner": "IDEA-Research",
                     "repo": "Grounded-Segment-Anything",
-                    "stars": 17801,
+                    "stars": 17800,
                     "topics": [
                       "3d-whole-body-pose-estimation",
                       "automatic-labeling-system",
@@ -1649,7 +1649,7 @@
                     "open_issues": 27,
                     "owner": "LogosIntelligenceLab",
                     "repo": "Semantic-Segment-Anything",
-                    "stars": 2302,
+                    "stars": 2301,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -1885,7 +1885,7 @@
                     "open_issues": 19,
                     "owner": "yatengLG",
                     "repo": "ISAT_with_segment_anything",
-                    "stars": 2209,
+                    "stars": 2210,
                     "topics": [
                       "annotation-tool",
                       "computer-vision",
@@ -2038,7 +2038,7 @@
                     "open_issues": 33,
                     "owner": "NVIDIA-AI-IOT",
                     "repo": "nanosam",
-                    "stars": 930,
+                    "stars": 931,
                     "topics": [
                       "jetson-orin",
                       "jetson-orin-nano",
@@ -2145,7 +2145,7 @@
                     "open_issues": 41,
                     "owner": "z-x-yang",
                     "repo": "Segment-and-Track-Anything",
-                    "stars": 3147,
+                    "stars": 3148,
                     "topics": [
                       "interactive-segmentation",
                       "segment-anything",
@@ -2404,7 +2404,7 @@
                     "open_issues": 72,
                     "owner": "continue-revolution",
                     "repo": "sd-webui-segment-anything",
-                    "stars": 3490,
+                    "stars": 3488,
                     "topics": [
                       "segment-anything",
                       "stable-diffusion",
@@ -2555,7 +2555,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:54:28.549Z",
+    "last_updated": "2026-12-01T07:19:18.293Z",
     "original_repository_info": {
       "archived": false,
       "description": "Tracking and collecting papers/projects/others related to Segment Anything.",
