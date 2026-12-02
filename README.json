@@ -21,7 +21,7 @@
                 "open_issues": 273,
                 "owner": "openai",
                 "repo": "CLIP",
-                "stars": 34684,
+                "stars": 34690,
                 "topics": [
                   "deep-learning",
                   "machine-learning"
@@ -45,7 +45,7 @@
                 "open_issues": 314,
                 "owner": "google-research",
                 "repo": "scenic",
-                "stars": 3850,
+                "stars": 3851,
                 "topics": [
                   "attention",
                   "computer-vision",
@@ -95,7 +95,7 @@
                 "open_issues": 60,
                 "owner": "baaivision",
                 "repo": "Painter",
-                "stars": 2596,
+                "stars": 2597,
                 "topics": [
                   "cvpr2023",
                   "generalist-model",
@@ -124,7 +124,7 @@
                 "open_issues": 326,
                 "owner": "IDEA-Research",
                 "repo": "GroundingDINO",
-                "stars": 10779,
+                "stars": 10783,
                 "topics": [
                   "object-detection",
                   "open-world",
@@ -148,10 +148,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2024-09-18T17:46:55Z",
-                "open_issues": 600,
+                "open_issues": 599,
                 "owner": "facebookresearch",
                 "repo": "segment-anything",
-                "stars": 55207,
+                "stars": 55212,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:42:58.421Z"
@@ -172,7 +172,7 @@
                 "open_issues": 60,
                 "owner": "baaivision",
                 "repo": "Painter",
-                "stars": 2596,
+                "stars": 2597,
                 "topics": [
                   "cvpr2023",
                   "generalist-model",
@@ -222,7 +222,7 @@
                 "open_issues": 492,
                 "owner": "facebookresearch",
                 "repo": "sam2",
-                "stars": 20262,
+                "stars": 20273,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:42:58.421Z"
@@ -434,7 +434,7 @@
                     "open_issues": 145,
                     "owner": "CASIA-LMC-Lab",
                     "repo": "FastSAM",
-                    "stars": 8451,
+                    "stars": 8452,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -455,7 +455,7 @@
                     "open_issues": 119,
                     "owner": "ChaoningZhang",
                     "repo": "MobileSAM",
-                    "stars": 5941,
+                    "stars": 5945,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -544,7 +544,7 @@
                     "open_issues": 54,
                     "owner": "yformer",
                     "repo": "EfficientSAM",
-                    "stars": 2504,
+                    "stars": 2503,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -565,7 +565,7 @@
                     "open_issues": 29,
                     "owner": "chongzhou96",
                     "repo": "EdgeSAM",
-                    "stars": 1183,
+                    "stars": 1184,
                     "topics": [
                       "coreml",
                       "on-device-ai",
@@ -680,7 +680,7 @@
                     "open_issues": 66,
                     "owner": "tianrun-chen",
                     "repo": "SAM-Adapter-PyTorch",
-                    "stars": 1559,
+                    "stars": 1560,
                     "topics": [
                       "2d-segmentation",
                       "adapter",
@@ -832,11 +832,11 @@
                     "id": 635751761,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T06:34:04Z",
-                    "open_issues": 95,
+                    "last_commit": "2026-12-02T12:53:32Z",
+                    "open_issues": 88,
                     "owner": "computational-cell-analytics",
                     "repo": "micro-sam",
-                    "stars": 786,
+                    "stars": 788,
                     "topics": [
                       "annotation",
                       "automatic-segmentation",
@@ -1058,7 +1058,7 @@
                     "open_issues": 0,
                     "owner": "OpenGVLab",
                     "repo": "Instruct2Act",
-                    "stars": 376,
+                    "stars": 377,
                     "topics": [
                       "chatgpt",
                       "clip",
@@ -1120,7 +1120,7 @@
                     "open_issues": 20,
                     "owner": "zyc00",
                     "repo": "Point-SAM",
-                    "stars": 480,
+                    "stars": 481,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -1211,7 +1211,7 @@
                     "open_issues": 35,
                     "owner": "Jumpat",
                     "repo": "SegmentAnythingin3D",
-                    "stars": 1031,
+                    "stars": 1032,
                     "topics": [
                       "3d",
                       "3d-segmentation",
@@ -1409,7 +1409,7 @@
                     "open_issues": 41,
                     "owner": "z-x-yang",
                     "repo": "Segment-and-Track-Anything",
-                    "stars": 3148,
+                    "stars": 3147,
                     "topics": [
                       "interactive-segmentation",
                       "segment-anything",
@@ -1594,7 +1594,7 @@
                     "open_issues": 310,
                     "owner": "IDEA-Research",
                     "repo": "Grounded-Segment-Anything",
-                    "stars": 17800,
+                    "stars": 17801,
                     "topics": [
                       "3d-whole-body-pose-estimation",
                       "automatic-labeling-system",
@@ -1852,7 +1852,7 @@
                     "open_issues": 51,
                     "owner": "vietanhdev",
                     "repo": "anylabeling",
-                    "stars": 3534,
+                    "stars": 3535,
                     "topics": [
                       "auto-labeling",
                       "computer-vision",
@@ -2145,7 +2145,7 @@
                     "open_issues": 41,
                     "owner": "z-x-yang",
                     "repo": "Segment-and-Track-Anything",
-                    "stars": 3148,
+                    "stars": 3147,
                     "topics": [
                       "interactive-segmentation",
                       "segment-anything",
@@ -2253,7 +2253,7 @@
                     "open_issues": 9,
                     "owner": "Anything-of-anything",
                     "repo": "Anything-3D",
-                    "stars": 1641,
+                    "stars": 1640,
                     "topics": [
                       "3d",
                       "computer-vision",
@@ -2280,7 +2280,7 @@
                     "open_issues": 61,
                     "owner": "cvlab-columbia",
                     "repo": "zero123",
-                    "stars": 3069,
+                    "stars": 3068,
                     "topics": [
                       "image-to-3d",
                       "novel-view-synthesis",
@@ -2307,7 +2307,7 @@
                     "open_issues": 9,
                     "owner": "Anything-of-anything",
                     "repo": "Anything-3D",
-                    "stars": 1641,
+                    "stars": 1640,
                     "topics": [
                       "3d",
                       "computer-vision",
@@ -2362,7 +2362,7 @@
                     "open_issues": 45,
                     "owner": "sail-sg",
                     "repo": "EditAnything",
-                    "stars": 3421,
+                    "stars": 3420,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:42:58.421Z"
@@ -2555,7 +2555,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:19:18.293Z",
+    "last_updated": "2026-12-02T14:09:57.851Z",
     "original_repository_info": {
       "archived": false,
       "description": "Tracking and collecting papers/projects/others related to Segment Anything.",
